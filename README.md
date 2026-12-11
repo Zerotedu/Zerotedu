@@ -25,11 +25,11 @@ Busca vagas de TI, compara cada uma com o meu perfil e monta um currículo sob m
 `Python` `FastAPI` `SQLite` `pytest` · em desenvolvimento, repositório privado por enquanto
 
 ### [Jogo do número secreto](https://github.com/Zerotedu/jogo-do-numero-secreto)
-Jogo de adivinhação que narra as dicas em voz alta, em português. [Jogar agora](https://jogo-tau-brown.vercel.app)
+Jogo de adivinhação que narra as dicas em voz alta, em português. [Jogar agora](https://zerotedu.github.io/jogo-do-numero-secreto/)
 `JavaScript` `HTML` `CSS`
 
 ### [Robotron 2000](https://github.com/Zerotedu/robotron-2000)
-Montador de robô em que cada peça muda força, poder, energia e velocidade. [Ver online](https://robotron-2000-zerotedu.vercel.app)
+Montador de robô em que cada peça muda força, poder, energia e velocidade. [Ver online](https://zerotedu.github.io/robotron-2000/)
 `JavaScript` `HTML` `CSS`
 
 ## Formação
