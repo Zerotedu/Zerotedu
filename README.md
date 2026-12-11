@@ -1,6 +1,6 @@
 # Eduardo Dias Gonçalves
 
-**Suporte de TI e ERP · Estudante de Análise e Desenvolvimento de Sistemas · Cachoeirinha, RS**
+**Suporte de TI | Help Desk e Service Desk | Suporte a ERP | Hardware e Infraestrutura | Estudante de ADS · Cachoeirinha, RS**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardo--dias--goncalves-0A66C2)](https://www.linkedin.com/in/eduardo-dias-goncalves/)
 
